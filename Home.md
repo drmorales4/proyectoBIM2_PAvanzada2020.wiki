@@ -9,6 +9,6 @@
 ### * David Morales
 ### * Nohelia Ludeña
 
-### Período académico abril 2020 – agosto 2020 
+## Período académico abril 2020 – agosto 2020 
 ## Loja - Ecuador
 
