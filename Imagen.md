@@ -1,0 +1,1 @@
+![](https://www.simple2us.com/wp-content/uploads/2018/10/big-data.jpg)
