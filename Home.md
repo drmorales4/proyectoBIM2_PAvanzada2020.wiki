@@ -1,9 +1,9 @@
-# Universidad Tecnica Particular de loja
-![](https://lh3.googleusercontent.com/proxy/_bxNhHUr8_x32PR80soTjWMfls-PdnXoXMp9joI84zk4sULDrcYiEAkwtf0g_sMpI-rw20OZX1ItDd54ShnwAUG-T0oxnI-sQoB7sKBhDk5g3ckLs34MvrvMVEDXZxAO9smpKEoDNA)
 
-## Ciencias de la Computacion
-## Programacion Avanzada 
-## Proyecto Segundo Bimestre
+> > > # Universidad Tecnica Particular de loja
+> > > > > > > ![](https://lh3.googleusercontent.com/proxy/fsTDHtjJ1CbYt7yaYgCY9W0Wj4djVcfssQC6k8Qm58-4Atp7VTZR5674Qrm6d5cdBGq4JEzbHLdQ0engHt3sC2eYvcHsuop2zX425aHtwroq_cquXgbX9GJJSHSSAjoSMn-dBgG8Wg)
+> > > > > ## Ciencias de la Computacion
+> > > > > >## Programacion Avanzada 
+> > > > > ## Proyecto Segundo Bimestre
 
 ## Integrantes:
 ### * David Morales
