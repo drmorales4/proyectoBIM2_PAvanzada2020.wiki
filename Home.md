@@ -24,6 +24,7 @@ Este concepto concepto de big data engloba muchas ideas y aproximaciones, pero t
 
 ## Para que sirve
 Big Data no solo permite almacenar o procesar una gran cantidad de datos, sino que facilita el hecho de recibirlos y tener disponible esa información más rápidamente. Es muy ágil y te permite conocer el estado de un lanzamiento o el resultado de una estrategia inmediatamente.
+
 El concepto de Big Data también engloba las infraestructuras, tecnologías y servicios que han sido creados para poder gestionar esta gran cantidad de información.
 Big Data no se refiere únicamente a los datos, sino sobre todo a la capacidad de poderlos explotar para extraer información y conocimiento de valor.
 
