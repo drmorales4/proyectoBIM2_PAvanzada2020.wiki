@@ -57,3 +57,9 @@ El análisis de Big Data ayuda a las organizaciones a aprovechar sus datos y uti
 
 ![](https://revistadigital.inesem.es/informatica-y-tics/files/2013/07/Inesem_big_data1.jpg)
 
+## Bibliografía 
+* Anónimo. (2018). Las aplicaciones del big data más importantes. 2020, de Universidad Internacional de Valencia Sitio web: https://www.universidadviu.com/las-aplicaciones-del-big-data-mas-importantes/
+* Alain Chas. (s/f). Qué es Big Data. 2020, de aura portal Sitio web: https://www.auraportal.com/es/que-es-big-data/
+* Anónimo. (2020). Beneficios y aplicaciones del Big Data. 2020, de BBVA Sitio web: https://bbvaopen4u.com/es/actualidad/beneficios-y-aplicaciones-del-big-data
+
+
