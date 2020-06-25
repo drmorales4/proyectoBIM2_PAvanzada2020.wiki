@@ -17,6 +17,8 @@
 
 
 # BIG DATA
+![](https://isarq.com/wp-content/uploads/2018/08/business-intelligence.gif)
+
 ## Que es Big Data?
 
 Cuando hablamos de Big Data nos referimos a conjuntos de datos o combinaciones de conjuntos de datos, especialmente procedentes de nuevas fuentes de datos, cuyo tamaño (volumen), complejidad (variabilidad) y velocidad de crecimiento (velocidad) dificultan su captura, gestión, procesamiento o análisis mediante tecnologías y herramientas convencionales, tales como bases de datos relacionales y estadísticas convencionales o paquetes de visualización, dentro del tiempo necesario para que sean útiles.
@@ -35,3 +37,23 @@ Proporciona un punto de referencia. Con una cantidad tan grande de información,
 La recopilación de grandes cantidades de datos y la búsqueda de tendencias dentro de los datos permiten que las empresas se muevan mucho más rápidamente, sin problemas y de manera eficiente. También les permite eliminar las áreas problemáticas antes de que los problemas acaben con sus beneficios o su reputación.
 
 El análisis de Big Data ayuda a las organizaciones a aprovechar sus datos y utilizarlos para identificar nuevas oportunidades. El big data permite recopilar información de las visitas de la página web, redes sociales, registros de llamadas y otros orígenes de datos para perfeccionar la experiencia de interacción, así como optimizar el valor que se ofrece.
+
+## Características 
+### Las 7 V del Big Data
+1. **Volumen de información:** Cantidad de datos que son generados y se almacenan con la finalidad de procesarlos para transformar los datos en acciones.
+2. **Velocidad de datos:** Es la rapidez en la que los datos son creados, almacenados y procesados en tiempo real.
+3. **Variedad de datos:** Formas, tipos y fuentes en las que se registran los datos.
+4. **Veracidad de los datos:** Es la incertidumbre de los datos, es decir, el grado de fiabilidad de la información recibida.
+5. **Viabilidad:** Capacidad que tienen las compañías en generar un uso eficaz del gran volumen de datos que manejan.
+6. **Visualización de datos:** Modo en el que los datos son presentados para encontrar patrones y claves ocultas en el tema a investigar.
+7. **Valor de datos:** Datos que se transforman en información; esta a su vez se convierte en conocimiento, y este en acción o decisión.
+
+## Aplicaciones
+### Aplicaciones Principales
+* **La exploración de grandes datos:** Las tres 'V' del Big Data (velocidad, volumen y variedad) reflejan el reto al que se enfrentan las grandes compañías a la hora de dar a los datos un valor para tomar mejores decisiones, mejorar las operaciones y reducir los riesgos. Por lo tanto, es necesario poder navegar de forma fácil para obtener la información tanto dentro de los sistemas de la compañía como los datos que llegan desde afuera.
+* **Extensión de la seguridad/inteligencia:** Mecanismos para localizar anomalías y prevenir ataques.
+* **Análisis de Operaciones:** Permite obtener visibilidad en tiempo real de las operaciones, la experiencia del cliente, transacciones y comportamiento.
+* **Aumentar el almacén de datos:** Se trata de ampliar una estructura de almacenamiento de datos ya existente aplicando las ventajas de Big Data para incrementar su valor. 
+
+![](https://revistadigital.inesem.es/informatica-y-tics/files/2013/07/Inesem_big_data1.jpg)
+
