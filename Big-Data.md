@@ -63,9 +63,40 @@ El análisis exploratorio de datos (Exploratory Data Analysis, EDA) o estadísti
 El objetivo de este análisis es explorar, describir, resumir y visualizar la naturaleza de los datos recogidos en las variables aleatorias del proyecto o investigación de interés, mediante la aplicación de técnicas simples de resumen de datos y métodos gráficos sin asumir asunciones para su interpretación.
 
 
+# Apache Spark
+Es un sistema computacional de clústeres abiertos, motor de análisis unificado, ultrarrápido para Big Data y Machine Learning.
+Es un motor ultrarrápido para el almacenamiento, procesamiento y análisis de grandes volúmenes de datos. Es de código abierto y se encuentra gestionado por la Apache Software Foundation.
+
+### Un poco de historia
+* Apache Spark nació en 2009 en la Universidad de Berkeley, y actualmente se encuentra en la versión 2.3.0.
+* Nació prácticamente de un paper de Google y a partir de ahí fue evolucionando, pasando por los procesos mapreduce.
+* En 2008, aproximadamente, apareció Hive y HBase, que son dos herramientas del ecosistema de Hadoop.
+* A partir de 2009-2010 comenzó la primera versión alfa de Apache Spark.
+* Apache Spark se sitúa dentro del ecosistema de Apache Haddop, por lo cual se considera como “hija” del mismo.
+
+### Componentes
+1. **Spark SQL:** Permite acceder a los datos de manera estructurada. También facilita la integración de Spark con Hive, ODBC, JDBC y herramientas de business intelligence.
+2. **Spark Streaming:** Brinda soporte para el procesamiento de datos en tiempo real. Esto mediante un sistema de empaquetamiento de pequeños lotes.
+3. **MLlib – Machine Learning Library:** Ofrece una biblioteca de algoritmos muy potentes de machine learning.
+4. **GraphX:** Proporciona una API de procesamiento gráfico para computación paralela de grafos.
+
+### Ventajas 
+* Procesamiento en memoria de los resultados parciales.
+* Soporte para múltiples lenguajes.
+* Tolerancia a fallos implícita.
+* Módulos que lo extienden para streaming, Machine Learning, acceso a datos, grafos.
+
+
+
+
+
+
 ## Bibliografía 
 * Anónimo. (2018). Las aplicaciones del big data más importantes. 2020, de Universidad Internacional de Valencia Sitio web: https://www.universidadviu.com/las-aplicaciones-del-big-data-mas-importantes/
 * Alain Chas. (s/f). Qué es Big Data. 2020, de aura portal Sitio web: https://www.auraportal.com/es/que-es-big-data/
 * Anónimo. (2020). Beneficios y aplicaciones del Big Data. 2020, de BBVA Sitio web: https://bbvaopen4u.com/es/actualidad/beneficios-y-aplicaciones-del-big-data
-
+* Abraham Requena Mesa. (2018). Qué es Apache Spark. 2020, de openwebinars Sitio web: https://openwebinars.net/blog/que-es-apache-spark/
+* Sebastian Ilabaca. (2020). ¿QUÉ ES APACHE SPARK?|. 2020, de Analytics Sitio web: https://www.analytics10.com/que-es-apache-spark/
+* Manuel Zaforas. (2016). Spark: un destello en el universoBig Data.. 2020, de Paradigma Sitio web: https://www.paradigmadigital.com/dev/spark-un-destello-en-el-universo-big-data/
+* 
 
