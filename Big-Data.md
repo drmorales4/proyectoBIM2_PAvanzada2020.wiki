@@ -93,8 +93,28 @@ Es un motor ultrarrápido para el almacenamiento, procesamiento y análisis de g
 * Módulos que lo extienden para streaming, Machine Learning, acceso a datos, grafos.
 
 
+# RDDs
+Un RDD, según Spark, se define como una colección de elementos que es tolerante a fallos y que es capaz de operar en paralelo.
 
+### Características
+* Es la principal abstracción de datos, el tipo de dato básico que tiene Apache Spark.
+* Los RDD están particionados en los distintos nodos del clúster, ya que Apache Spark se suele instalar en un clúster o conjunto de máquinas, por lo que esos RRDs se encuentran distribuidos sobre esas máquinas. Con ello se consigue la tolerancia a fallos, porque si falla una máquina tenemos el fichero en otras máquinas.
 
+### SparkConf y SparkContext
+Son el tipo de objeto básico a la hora de comenzar a crear los RDDs.
+1. **SparkContext:** Nos va a cómo vamos a acceder a nuestro clúster.
+2. **SparkConf:** Va a tener información acerca de nuestra aplicación, ya sea el número de hilos, la memoria que queramos que consuma, etc.
+
+# Cross Tabulation Analysis
+
+El análisis de tabulación cruzada ha sido un método cada vez más popular para ayudar a las organizaciones a identificar con precisión patrones y tendencias dentro de sus datos y obtener resultados significativos y aplicables a los negocios. El análisis de tabulación cruzada proporciona una comparación de la relación entre variables utilizando métodos de investigación cuantitativos. Es ideal para encuestas y estudios de mercado porque ayuda a las empresas a encontrar conexiones en sus investigaciones y encuestas. Al utilizar la tabulación cruzada para extraer cantidades masivas de datos, las organizaciones pueden identificar mejor la información que es más útil para sus objetivos, metas y consultas.
+
+Esta técnica analítica es vital para promover el crecimiento, las estrategias y el desarrollo de iniciativas centrales de investigación empresarial.
+
+### Aplicaciones
+El análisis de tabulación cruzada es esencial para probar hipótesis y probabilidades en el análisis estadístico. La tabulación cruzada está diseñada para mostrar datos en una tabla, haciendo que esos datos sean mucho más fáciles de leer e interpretar.
+
+Los eventos independientes que contienen características específicas, definidas independientemente, se tabulan u organizan en una tabla de contingencia. Se crea un modelo basado en las leyes de probabilidad para determinar cuáles serían los valores de las celdas si las variables únicas fueran independientes. La correlación entre las variables se puede medir, comparar o probar contra los valores pronosticados.
 
 
 ## Bibliografía 
