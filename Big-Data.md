@@ -92,18 +92,47 @@ Es un motor ultrarrápido para el almacenamiento, procesamiento y análisis de g
 * Tolerancia a fallos implícita.
 * Módulos que lo extienden para streaming, Machine Learning, acceso a datos, grafos.
 
+# ¿Que es Dataset?
+Es un conjunto de datos que a menudo se encuentran tabulados, su representación es similar a la de una matriz (únicamente en datos estructurados), es decir, es representado por filas y columnas, también es similar a una tabla de una base de datos (tipo relacional).
 
-# RDDs
-Un RDD, según Spark, se define como una colección de elementos que es tolerante a fallos y que es capaz de operar en paralelo.
+Cada fila representa un registro del dataset (pueden contener o no un identificador) y las columnas actúan como variables de un dataset que describen a ese registro, por ejemplo, en un entorno bancario tendríamos a la fila o cliente 1, y las columnas o variables que describieran información personal del cliente (Nombre, Apellidos, número de hijos, saldo actual…)
+
+Su principal diferencia con una matriz es que una matriz es estrictamente numérica y un dataset puede contener otro tipo de información como números enteros, decimales o caracteres.
+
+
+# ¿Que es Dataframe?
+Es la estructura de datos más común en cuando realizamos cualquier análisis estadístico, ya que nos permite tomar muy fácilmente tomar una muestra de los datos y convertir archivos como .csv, .xml o. json entre otros como dataframe.
+
+### Principales lenguajes de programación de Dataframes
+Los principales lenguajes de programación en manipulación de dataframes son Python y R, siendo los dataframes un tipo de clase especial de este último lenguaje. Por lo general, se almacenarán en memoria para ser accesibles y poder realizar operaciones sobre ellos.
+
+Como podemos comprobar, ya podemos ver las principales diferencias entre los dataset los dataframe, los dataset pueden estar almacenados en repositorios, archivos o en disco, y los dataframe por lo general se guardan en memoria RAM, son obtenidos a través de los dataset.
+
+En la siguiente imagen se pude observar un ejemplo de la estructura de un dataframe:
+
+![](https://d2xtbylwu97mzb.cloudfront.net/blog/tecnologia/wp-content/uploads/2019/06/estructura-de-un-dataframe-300x263.jpg?x44482)
+
+ 
+
+# Resilient Distributed Datasets (RDD)
+Uno de los pilares base de Apache Spark, los Resilient Distributed Datasets (RDD), se tratan de datasets tolerantes a fallos, capaces de operar en paralelo (esta es la razón por la que son uno de los pilares base de Spark, ya que Spark, se basa principalmente en procesos paralelizados). 
 
 ### Características
-* Es la principal abstracción de datos, el tipo de dato básico que tiene Apache Spark.
+* Los RDD son un tipo de estructura de Spark
+* No son mutables, es decir, si deseamos realizar una operación sobre un RDD, tendremos obligatoriamente que generar uno nuevo (Para evitar problemas de ineficiencia no se crean copias de los datos, si no grafos tipo DAG, que almacenan todas las funciones de edición sobre un RDD).
 * Los RDD están particionados en los distintos nodos del clúster, ya que Apache Spark se suele instalar en un clúster o conjunto de máquinas, por lo que esos RRDs se encuentran distribuidos sobre esas máquinas. Con ello se consigue la tolerancia a fallos, porque si falla una máquina tenemos el fichero en otras máquinas.
 
 ### SparkConf y SparkContext
 Son el tipo de objeto básico a la hora de comenzar a crear los RDDs.
 1. **SparkContext:** Nos va a cómo vamos a acceder a nuestro clúster.
 2. **SparkConf:** Va a tener información acerca de nuestra aplicación, ya sea el número de hilos, la memoria que queramos que consuma, etc.
+
+## Principales diferencias entre un RDD y Dataframes
+1. Tanto RDD como los dataframes provienen de datasets.
+2. Los RDD son un tipo de estructura de datos especial de Apache Spark, mientras que los dataframes son una clase especial de R.
+3. Los RDD necesitan ser subidos a HDFS previamente, los dataframes pueden ser cargados en memoria directamente desde un archivo como por ejemplo un .csv
+4. Los RDD se encuentran distribuidos entre los cluster, los dataframes en un único cluster o máquina.
+5. Los RDD son inmutables (su edición va generando el DAG), mientras que los dataframes admiten operaciones sobre los propios datos, es decir, podemos cambiarlos en memoria.
 
 # Cross Tabulation Analysis
 
@@ -124,5 +153,6 @@ Los eventos independientes que contienen características específicas, definida
 * Abraham Requena Mesa. (2018). Qué es Apache Spark. 2020, de openwebinars Sitio web: https://openwebinars.net/blog/que-es-apache-spark/
 * Sebastian Ilabaca. (2020). ¿QUÉ ES APACHE SPARK?|. 2020, de Analytics Sitio web: https://www.analytics10.com/que-es-apache-spark/
 * Manuel Zaforas. (2016). Spark: un destello en el universoBig Data.. 2020, de Paradigma Sitio web: https://www.paradigmadigital.com/dev/spark-un-destello-en-el-universo-big-data/
-* 
+* Juan Manuel Moreno. (2019). Dataframe, Dataset y RDD en R y Spark. 2020, de IMF Business School Sitio web: https://blogs.imf-formacion.com/blog/tecnologia/dataframe-dataset-rdd-r-sparl-201906/
+
 
