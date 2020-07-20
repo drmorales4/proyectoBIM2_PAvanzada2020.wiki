@@ -56,7 +56,7 @@ El análisis de Big Data ayuda a las organizaciones a aprovechar sus datos y uti
 * **Análisis de Operaciones:** Permite obtener visibilidad en tiempo real de las operaciones, la experiencia del cliente, transacciones y comportamiento.
 * **Aumentar el almacén de datos:** Se trata de ampliar una estructura de almacenamiento de datos ya existente aplicando las ventajas de Big Data para incrementar su valor. 
 
-![](https://revistadigital.inesem.es/informatica-y-tics/files/2013/07/Inesem_big_data1.jpg)
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/bigdata-types.jpg)
 
 # Análisis exploratorio de datos
 El análisis exploratorio de datos (EDA: Exploratory Data Analysis) o estadística descriptiva es un paso previo e imprescindible a la hora de comprender los datos con los que se va a trabajar y altamente recomendable para una correcta metodología de investigación. Es el tratamiento estadístico al que se someten las muestras recogidas durante un proceso de investigación en cualquier campo científico.
