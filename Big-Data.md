@@ -17,7 +17,8 @@
 
 
 # BIG DATA
-![](https://isarq.com/wp-content/uploads/2018/08/business-intelligence.gif)
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/bigdata1.gif)
 
 ## Que es Big Data?
 
