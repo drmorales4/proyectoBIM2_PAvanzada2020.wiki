@@ -200,6 +200,21 @@ Hay una gran variedad de métodos de visualización para presentar los datos de 
 * **Infografías:** Las infografías son más elaboradas y buenas cuando se utiliza los datos para compartir información, difundirla y generar discusión, sobre todo con el objetivo de generar tráfico y enlaces para un sitio web.
 
 
+# Spark Sql
+Spark SQL es un módulo de Spark para el procesamiento de datos estructurados. 
+Proporciona una abstracción de programación llamada DataFrames y también puede actuar como un motor de consulta SQL distribuido. 
+
+Permite que las consultas de Hadoop Hive no modificadas se ejecuten hasta 100 veces más rápido en implementaciones y datos existentes. También proporciona una integración poderosa con el resto del ecosistema de Spark (por ejemplo, integrando el procesamiento de consultas SQL con el aprendizaje automático).
+
+Spark SQL ofrece compatibilidad nativa para SQL a Spark y optimiza el proceso de consulta de datos almacenados tanto en RDD (conjuntos de datos distribuidos de Spark) como en fuentes externas. 
+
+Spark SQL difumina convenientemente las líneas entre los RDD y las tablas relacionales. Unificar estas poderosas abstracciones hace que sea fácil para los desarrolladores mezclar comandos SQL que consultan datos externos con análisis complejos, todo dentro de una sola aplicación.
+
+Spark SQL permite:
+* Importe datos relacionales de archivos de parquet y tablas de Hive
+* Ejecute consultas SQL sobre datos importados y RDD existentes
+* Escriba fácilmente RDD en tablas de Hive o archivos de Parquet
+
 ## Bibliografía 
 * Anónimo. (2018). Las aplicaciones del big data más importantes. 2020, de Universidad Internacional de Valencia Sitio web: https://www.universidadviu.com/las-aplicaciones-del-big-data-mas-importantes/
 * Alain Chas. (s/f). Qué es Big Data. 2020, de aura portal Sitio web: https://www.auraportal.com/es/que-es-big-data/
