@@ -172,7 +172,6 @@ Incluso muy grandes cantidades de datos complicados comienzan a tener sentido cu
 
 ## Ventajas y beneficios de visualización de datos
 
-![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/imagen-visualizaciones3.jpg)
 
 Nuestra atención se centra en los colores y patrones. Podemos distinguir rápidamente, por ejemplo, el rojo del azul y un cuadrado de un círculo. Desde el arte y los anuncios hasta los programas de televisión y las películas, nuestra cultura es extremadamente visual.
 
