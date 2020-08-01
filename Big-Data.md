@@ -152,6 +152,21 @@ El análisis de tabulación cruzada es esencial para probar hipótesis y probabi
 
 Los eventos independientes que contienen características específicas, definidas independientemente, se tabulan u organizan en una tabla de contingencia. Se crea un modelo basado en las leyes de probabilidad para determinar cuáles serían los valores de las celdas si las variables únicas fueran independientes. La correlación entre las variables se puede medir, comparar o probar contra los valores pronosticados.
 
+# Análisis y visualización
+
+La visualización de datos es la representación gráfica de información y datos, o es el proceso de búsqueda, interpretación, contraste y comparación de datos que permite un conocimiento en profundidad y detalle de los mismos de tal forma que se transformen en información comprensible para el usuario. Al utilizar elementos visuales como barras, cuadros, gráficos y mapas, etc. Las herramientas de visualización de datos proporcionan una manera accesible de ver y comprender tendencias, valores atípicos y patrones en los datos.
+
+En el mundo del big data, las herramientas y tecnologías de visualización de datos son esenciales para analizar grandes cantidades de información y tomar decisiones basadas en los datos. Las visualizaciones de datos hechas correctamente ofrecen información clave sobre conjuntos de datos complicados de maneras que son significativas e intuitivas.
+
+## Importancia
+
+Por la forma en que las personas procesan la información, el uso de diagramas o gráficas para visualizar grandes cantidades de datos complejos es más fácil que verlos, por ejemplo, en hojas de cálculo o reportes. La visualización de datos es una forma fácil y rápida de transmitir conceptos de manera universal, y puede experimentar con diferentes escenarios haciendo ajustes ligeros.
+
+Mediante el uso de representaciones gráficas de información de negocios, las empresas pueden ver grandes cantidades de datos de formas claras y cohesivas, y sacar conclusiones a partir de esa información. Y puesto que es considerablemente más rápido analizar información en formato gráfico que información en hojas de cálculo, las empresas pueden abordar problemas o responder a preguntas de una manera más oportuna. Las visualizaciones de datos y los gráficos de información se han convertido en una herramienta esencial para los principales medios de comunicación de hoy en día.
+
+Incluso muy grandes cantidades de datos complicados comienzan a tener sentido cuando se presentan de manera gráfica; las empresas pueden reconocer parámetros con una correlación muy estrecha. Algunas de las correlaciones serán obvias, pero otras no lo serán. Identificar esas relaciones ayuda a las empresas a enfocarse en áreas que más probablemente influenciarán sus metas más importantes.
+
+
 
 ## Bibliografía 
 * Anónimo. (2018). Las aplicaciones del big data más importantes. 2020, de Universidad Internacional de Valencia Sitio web: https://www.universidadviu.com/las-aplicaciones-del-big-data-mas-importantes/
