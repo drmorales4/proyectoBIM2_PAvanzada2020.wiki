@@ -178,6 +178,18 @@ Para los profesionales es cada vez más valioso poder usar los datos para tomar 
 ## Diferentes tipos de visualizaciones
 
 Para crear una buena visualización de datos, hay que comenzar con datos limpios que estén contrastados y completos. Una vez que los datos estén listos para visualizar, tienes que elegir el gráfico correcto. Esto puede ser complicado, pero hay muchos recursos disponibles para ayudarte a elegir el gráfico correcto.
+Hay una gran variedad de métodos de visualización para presentar los datos de forma eficaz e interesante.
+
+* Tabla: sirven para mostrar números, siempre se pueden trabajar y hacerlas más fáciles de descodificar a primera vista (con colores, explicación previa).
+* Gráfico de Barra: un gráfico de barra o columna hace énfasis en la comparación entre elementos en un período de tiempo específico.
+* Gráficos de Línea: un gráfico de línea muestra las relaciones de los cambios en los datos en un período de tiempo.
+* Gráfico Circular: también conocido como pie en inglés. Se utiliza para mostrar cómo diferentes partes representan un total.
+* Gráficos de Dispersión: los gráficos de Dispersión o Scatter Plot son útiles para mostrar la relación entre diferentes puntos de datos. Este tipo de gráfico utiliza valores numéricos para ambos ejes en lugar de utilizar categorías en alguno de los ejes como en los gráficos anteriores.
+* Gráfico de Burbujas: un gráfico de Burbujas o Bubble chart es una variación de un gráfico de dispersión en el que los puntos de datos se reemplazan por burbujas y el tamaño de las burbujas representa una dimensión adicional de los datos.
+* Treemap: consiste en un tipo de representación gráfica de datos jerárquicos en forma de rectángulos que ocupan el total del espacio de forma proporcional al valor de una variable.
+* Gráficos Sociales: un gráfico social es como un mapa global que muestra con quién se relacionan las personas. Estos gráficos constan de nodos (personas) y flechas (relaciones) que conectan los nodos.
+* Palabras: puedes utilizar nubes de palabras o tags para analizar y descubrir tendencias.
+* Infografías: las infografías son más elaboradas y buenas cuando se utiliza los datos para compartir información, difundirla y generar discusión, sobre todo con el objetivo de generar tráfico y enlaces para un sitio web.
 
 
 ## Bibliografía 
