@@ -154,11 +154,15 @@ Los eventos independientes que contienen características específicas, definida
 
 # Análisis y visualización
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/imagen-visualizaciones1.jpg)
+
 La visualización de datos es la representación gráfica de información y datos, o es el proceso de búsqueda, interpretación, contraste y comparación de datos que permite un conocimiento en profundidad y detalle de los mismos de tal forma que se transformen en información comprensible para el usuario. Al utilizar elementos visuales como barras, cuadros, gráficos y mapas, etc. Las herramientas de visualización de datos proporcionan una manera accesible de ver y comprender tendencias, valores atípicos y patrones en los datos.
 
 En el mundo del big data, las herramientas y tecnologías de visualización de datos son esenciales para analizar grandes cantidades de información y tomar decisiones basadas en los datos. Las visualizaciones de datos hechas correctamente ofrecen información clave sobre conjuntos de datos complicados de maneras que son significativas e intuitivas.
 
 ## Importancia
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/imagen-visualizaciones2.jpg)
 
 Por la forma en que las personas procesan la información, el uso de diagramas o gráficas para visualizar grandes cantidades de datos complejos es más fácil que verlos, por ejemplo, en hojas de cálculo o reportes. La visualización de datos es una forma fácil y rápida de transmitir conceptos de manera universal, y puede experimentar con diferentes escenarios haciendo ajustes ligeros.
 
@@ -168,6 +172,8 @@ Incluso muy grandes cantidades de datos complicados comienzan a tener sentido cu
 
 ## Ventajas y beneficios de visualización de datos
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/imagen-visualizaciones3.jpg)
+
 Nuestra atención se centra en los colores y patrones. Podemos distinguir rápidamente, por ejemplo, el rojo del azul y un cuadrado de un círculo. Desde el arte y los anuncios hasta los programas de televisión y las películas, nuestra cultura es extremadamente visual.
 
 La visualización de datos es una alternativa de arte visual que atrae nuestra atención y la dirige hacia el mensaje. Cuando vemos un gráfico, rápidamente identificamos las tendencias y los valores atípicos. Si podemos observar la información, nos resulta más fácil asimilarla. La visualización de datos se basa en contar historias con un propósito. Si alguna vez se enfrentó a una hoja de cálculo repleta de datos y no pudo detectar la tendencia, sabe hasta qué punto puede resultar efectiva una visualización.
@@ -176,6 +182,8 @@ La facilidad para interaccionar con la información, gráficos dinámicos, combi
 Para los profesionales es cada vez más valioso poder usar los datos para tomar decisiones y usar elementos visuales para contar historias con los datos para informar quién, qué, cuándo, dónde y cómo. Mientras que la educación tradicional normalmente dibuja una línea distinta entre la narración creativa y el análisis técnico, el mundo profesional moderno también valora a aquellos que pueden cruzar entre las dos: la visualización de datos se encuentra justo en el centro del análisis y la narración visual.
 
 ## Diferentes tipos de visualizaciones
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/imagen-visualizaciones4.jpg)
 
 Para crear una buena visualización de datos, hay que comenzar con datos limpios que estén contrastados y completos. Una vez que los datos estén listos para visualizar, tienes que elegir el gráfico correcto. Esto puede ser complicado, pero hay muchos recursos disponibles para ayudarte a elegir el gráfico correcto.
 Hay una gran variedad de métodos de visualización para presentar los datos de forma eficaz e interesante.
