@@ -172,10 +172,11 @@ Incluso muy grandes cantidades de datos complicados comienzan a tener sentido cu
 
 ## Ventajas y beneficios de visualización de datos
 
-
 Nuestra atención se centra en los colores y patrones. Podemos distinguir rápidamente, por ejemplo, el rojo del azul y un cuadrado de un círculo. Desde el arte y los anuncios hasta los programas de televisión y las películas, nuestra cultura es extremadamente visual.
 
 La visualización de datos es una alternativa de arte visual que atrae nuestra atención y la dirige hacia el mensaje. Cuando vemos un gráfico, rápidamente identificamos las tendencias y los valores atípicos. Si podemos observar la información, nos resulta más fácil asimilarla. La visualización de datos se basa en contar historias con un propósito. Si alguna vez se enfrentó a una hoja de cálculo repleta de datos y no pudo detectar la tendencia, sabe hasta qué punto puede resultar efectiva una visualización.
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/imagen-visualizaciones3.PNG)
 
 La facilidad para interaccionar con la información, gráficos dinámicos, combinando colores, tamaños, mapas, en múltiples formas de visualización.
 Para los profesionales es cada vez más valioso poder usar los datos para tomar decisiones y usar elementos visuales para contar historias con los datos para informar quién, qué, cuándo, dónde y cómo. Mientras que la educación tradicional normalmente dibuja una línea distinta entre la narración creativa y el análisis técnico, el mundo profesional moderno también valora a aquellos que pueden cruzar entre las dos: la visualización de datos se encuentra justo en el centro del análisis y la narración visual.
