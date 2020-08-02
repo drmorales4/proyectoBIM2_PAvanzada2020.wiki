@@ -223,5 +223,12 @@ Spark SQL permite:
 * Sebastian Ilabaca. (2020). ¿QUÉ ES APACHE SPARK?|. 2020, de Analytics Sitio web: https://www.analytics10.com/que-es-apache-spark/
 * Manuel Zaforas. (2016). Spark: un destello en el universoBig Data.. 2020, de Paradigma Sitio web: https://www.paradigmadigital.com/dev/spark-un-destello-en-el-universo-big-data/
 * Juan Manuel Moreno. (2019). Dataframe, Dataset y RDD en R y Spark. 2020, de IMF Business School Sitio web: https://blogs.imf-formacion.com/blog/tecnologia/dataframe-dataset-rdd-r-sparl-201906/
+* Infogram. (2018, Octubre 25). ¿Qué es la visualización de datos? Retrieved from ¿Qué es la visualización de datos?: https://infogram.com/es/pagina/visualizacion-datos
+* Inycom. (2015, Julio 11). ANÁLISIS Y VISUALIZACIÓN DE DATOS. Retrieved from ANÁLISIS Y VISUALIZACIÓN DE DATOS: https://www.inycom.es/soluciones-tecnologicas-analisis-visualizacion-datos
+* SAS. (2018, Julio 29). Visualización de datos. Retrieved from Visualización de datos: https://www.sas.com/es_pe/insights/big-data/data-visualization.html
+* tableau. (2018, Junio 05). Guía de visualización de datos: definición, ejemplos y recursos de aprendizaje. Retrieved from Guía de visualización de datos: definición, ejemplos y recursos de aprendizaje: https://www.tableau.com/es-es/learn/articles/data-visualization
+* tableau. (2019, Abril 21). Guía de visualización de datos para principiantes: definición, ejemplos y recursos de aprendizaje. Retrieved from Guía de visualización de datos para principiantes: definición, ejemplos y recursos de aprendizaje: https://www.tableau.com/es-mx/learn/articles/data-visualization
+* Wikipedia, c. d. (2020, Abril 17). Visualización de datos. Retrieved from Visualización de datos: https://es.wikipedia.org/w/index.php?title=Visualizaci%C3%B3n_de_datos&oldid=125258203
+
 
 
