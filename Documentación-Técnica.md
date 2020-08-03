@@ -229,6 +229,23 @@ De la misma manera se utiliza un pivot referente al género, se obtiene el numer
 
 Se observa que el ingreso máximo lo tienen los mestizos tanto en hombres y en mujeres, ya que es una de las etnias sociales mas numerosas y presentes en nuestro país 
 
+## Join
+### Inner Join
+Un join es la combinación de 2 o mas DataFrame, para obtener uno solo, todos los joins nos devolverán un nuevo DataFrame. Una de las formas es un Inner Join, usa un DataFrame A y un DataFrame B, nos devuelve la intersección o la variable que tienen en común A y B.
 
 
+## Usos y ejemplo
+Sacando información de Internet sobre las provincias del Ecuador con sus respectivos códigos, así mismo para los cantones. Generamos 2 nuevos csv con la información de código provincial, nombre de provincia. Y código de cantón, nombre de cantón.
+
+
+Leemos los archivos csv
+Hacemos un inner join. Creamos un nuevo DataFrame, donde le decimos a data que haga un join con el DataFrame dataProvincias, donde tome de data la columna provincia y esta sea igual a la columna código de dataProvincias y especificamos cual va a ser el join.
+
+Visualmente con el nuevo DataFrame.
+
+Así mismo para cantones.
+
+
+## Spark sql
+Spark SQL le permite consultar datos estructurados dentro de los programas Spark, utilizando SQL o una API conocida de DataFrame . Utilizable en Java, Scala, Python y R.
 
