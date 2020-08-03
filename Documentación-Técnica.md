@@ -2,24 +2,29 @@
 ## Spark
 ### Leer datos desde un archivo csv
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/1_lectura.PNG)
+
 Básicamente se esta utilizando el objeto spark para leer información que esta en el csv ahí mencionado, haciéndole algunas configuraciones, por ejemplo, estoy infiriendo en el esquema, un esquema sirve para saber los tipos de datos de cada una de las columnas; y también estoy configurando para que reconozca las cabeceras, y al final se lee el csv que se ubica en esa dirección.
 
 ### Crear un Esquema
 
 Si la data es muy grande, el tiempo que le va a tomar a spark inferir el esquema va a ser mucho, por lo tanto podemos crear un esquema y entregarle a spark diciéndole ya cual es el esquema de datos con el que se va a trabajar. Lo que tiene un esquema son los nombres de las columnas con los tipos de valores que son cada columna. Esto tiene algunas ventajas como evitar que spark haga la determinación del esquema que puede llegar a ser muy lento, y también permite determinar errores si los datos no coinciden con el esquema.
 
-
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/2_estructura.PNG)
 
 Primero importar datos necesarios. Luego creamos un objeto StructType y dentro existe un arreglo de StructField, y vamos poniendo como se van a llamar las columnas y también poniendo cual va a ser el tipo de dato. Y ya tenemos el esquema creado
 
 ### Leer datos con esquema
 Enviamos al objeto spark el esquema creado anteriormente, al momento de la lectura le enviamos atraves de spark read `.schema(myDataSchema)` le digo cual es el esquema que le estoy enviando y le quitamos la parte de inferir esquema.
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/3_lectura2.PNG)
 
 ### Imprimir Esquema
 `data.printSchema`
 
 Imprime el esquema que tiene el DataFrame.
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/4_esquema.PNG)
 
 ### Contar Numero de elementos
 Usamos `data.count` para contar la cantidad de filas que tiene el DataFrame.
@@ -30,89 +35,119 @@ Usamos `data.count` para contar la cantidad de filas que tiene el DataFrame.
 
 Imprime una tabla de resumen de cada una de las columnas que se hayan puesto a describir. Cuenta cuantos elementos o filas hay, muestra la media junto a la desviación estándar, también muestra el min y el max. Se puede describir una sola varible o tambien en grupo. El .show se usa para mostrar
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/5_describe.PNG)
 
 Cuando se usa el describe a un tipo de datos String o cadena, solo presenta la cantidad total, el valor max y el valor min
 ### select 
 Usar select para seleccionar las columnas que solamente queremos mostrar 
 `data.select("area").show()`
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/6_select.PNG)
+
 Con el distict para que muestre los valores únicos que existen, sin repetirse
 `data.select("area").distinct().show`
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/7_select2.PNG)
 
 Usar el .short("Var") para ordenar los resultados
 `data.select("area").distinct().sort("area").show`
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/8_select3.PNG)
 
 ### grupoBy
 Hacer que se agrupen por valores de alguna variable que le especifiquemos, por ejemplo, agrupar por la varible de grupo_ocupacion y hacer un conteo y ordenar por grupo_ocupacion mismo
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/9_group.PNG)
 
 Usar en el .show() la palabra **false** para que el resultado salga toda la cadena de texto.
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/10_grupo2.PNG)
 
 ### summary
 Es casi igual al **describe** pero en este caso se puede especificar los resultados que quiero que me muestre.
 
 `data.select("area", "genero", "estado_civil", "nivel_de_instruccion", "etnia", "condicion_actividad", "sectorizacion", "grupo_ocupacion", "rama_actividad").summary("count", "max", "min").show()`
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/11_summary.PNG)
+
 ## Usos y ejemplos
 ### Diferentes condiciones de actividad
 `data.select("condicion_actividad").distinct().show`
 
-
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/12_condicion.PNG)
 
 Consulta para seleccionar las distintas condiciones de actividad que hay
 ### Diferentes estados civiles
 `data.select("estado_civil").distinct().show`
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/13_estadocivil.PNG)
 
 Es una consulta para describir los diferentes estados civiles que existen
 ### Describir edades
 `data.describe("edad").show()`
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/14_edades.PNG)
 
 En este caso estamos describiendo edades para conocer cual son los valores min y max, para su analisis posterior
 ### Dividir la data en menores y mayores de edad
 Saber cual es la cantidad de personas mayores y menores de edad y generar 2 nuevos DataFrame con esta informacion de menores y mayores de edad
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/15_menores.PNG)
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/16_mayores.PNG)
 
 El **.where** nos sirve para poner condiciones.
-
 ### Porcentaje que representan los menores y mayores de edad
 Evidenciar cual es el porcentaje que representan los menores y mayores de edad con respecto a todos la data
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/17_porcentajes.PNG)
 
 ### Porcentajes de mayores de edad que tienen un empleo adecuado y son casados
 Conocer el porcentaje de mayores de edad que tienen un empleo adecuado y que estan casados, en este caso ya usamos el dataFrame de mayores de edad
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/18_casados.PNG)
 
 
 ### Cuantas personas mayores de edad tienen un empleo no remunerado.
 Conocer la cantidad de personas que son menores de edad y que trabajan pero no tienen remuneración.
 
-
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/19_empleoNoremunerado.PNG)
 
 ### Porcentaje de persona de la tercera edad cuentan con un Subempleo por insuficiencia de ingresos
 Conocer el porcentaje que representan las personas de tercera edad pero que tienen un Subempleo por insuficiencia de ingresos. En este caso creamos un nuevo DataFrame con las edades que sean mayores a 65 años
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/20_terceraEdad.PNG)
+
 Y luego sacamos el porcentaje
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/21_terceraEdad.PNG)
 
 ### Cuantas personas mayores de edad hombres, de tienen un Subempleo por insuficiencia de tiempo de trabajo
 Saber la cantidad de personas mayores de edad hombres, que están en una situación de Subempleo por insuficiencia de tiempo de trabajo
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/22_hombres.PNG)
 
 En el **where** deben ir 2 condiciones
 
 ### Cual es el porcentaje de personas menores de edad que tienen un desempleo abierto y un Desempleo oculto
 Conocer que porcentaje representan los menores de edad que tienen un desempleo abierto, esto quiere decir que están buscando trabajo pero que no han encontrado, y conocer el porcentaje que tienen un desempleo oculto, aquellos que no tienen un empleo y tampoco lo están buscando 
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/23_porcentaje.PNG)
+
 ### Cuantos hombres y mujeres mayores de edad cuentan con un empleo adecuado
 Cantidad de hombres y mujeres que son mayores de edad y que tienen un empleo adecuado
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/24_adecuado.PNG)
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/25_adecuado.PNG)
 
 En este caso creamos 2 nuevos DataFrame con los generos hombre y mujer
 ### Salario mínimo y máximo de hombres y mujeres que tienen un empleo adecuado
 Conocer el salario mínimo y máximo de hombres y mujeres, aquellos que tengan un empleo adecuado
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/26_min.PNG)
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/27_max.PNG)
 
 ## Pivot
 Se las conoce como tablas dinámicas. Se usa principalmente como una herramienta para el procesamiento de grandes cantidades de datos. Estas tablas con capaces de clasificar, contar, totalizar, entre otras funciones estadísticas. De forma automática de los DataFrame.
@@ -121,7 +156,7 @@ Se las conoce como tablas dinámicas. Se usa principalmente como una herramienta
 
 Lo que primero tenemos que hacer es agrupar, en este caso por etnia, luego de agrupar llamo al método pivot y le digo cuales van a ser las columnas, en este caso genero, luego se pone lo que va a ir en la intersección de estas 2 variables, en este caso le ponemos para conocer la cantidad, por lo tanto ponemos un **count **, lo ordenamos por etnia y lo mostramos.
 
-
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/28_pivote.PNG)
 
 ## Display
 En el caso de databricks para realizar visualizaciones se usa la función display, admite varios tipos de datos y visualizaciones.
@@ -130,11 +165,11 @@ Es la forma más fácil de crear una visualización de DataFrame en Databricks e
 
 Podemos repetir la misma consulta del **pivot**, le quitamos el .show() del final, y lo encerramos usando un display()
 
-
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/29_display.PNG)
 
 Lo que nos muestra es una tabla ya con formato, tambien podemos crear las visualizaciones.
 
-
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte1/30_display.PNG)
 
 ## Usos y ejercicios
 
