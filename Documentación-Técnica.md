@@ -268,18 +268,34 @@ Se observa que el ingreso máximo lo tienen los mestizos tanto en hombres y en m
 ### Inner Join
 Un join es la combinación de 2 o mas DataFrame, para obtener uno solo, todos los joins nos devolverán un nuevo DataFrame. Una de las formas es un Inner Join, usa un DataFrame A y un DataFrame B, nos devuelve la intersección o la variable que tienen en común A y B.
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/innerJoin.PNG)
 
 ## Usos y ejemplo
 Sacando información de Internet sobre las provincias del Ecuador con sus respectivos códigos, así mismo para los cantones. Generamos 2 nuevos csv con la información de código provincial, nombre de provincia. Y código de cantón, nombre de cantón.
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/1_dataprovincias.PNG)
 
 Leemos los archivos csv
 Hacemos un inner join. Creamos un nuevo DataFrame, donde le decimos a data que haga un join con el DataFrame dataProvincias, donde tome de data la columna provincia y esta sea igual a la columna código de dataProvincias y especificamos cual va a ser el join.
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/2_inner1.PNG)
+
 Visualmente con el nuevo DataFrame.
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/3_inner2.PNG)
 
 Así mismo para cantones.
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/4_inner3.PNG)
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/5_inner4.PNG)
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/6_inner5.PNG)
+
+### Fuentes.
+Provincias: http://www.ecuadorlegalonline.com/consultas/registro-civil/codigos-provincia-cedula-identidad/
+
+Cantones: https://www.utmachala.edu.ec/archivos/SNIESE/Codificacion_Provincia-Canton-Parroquia.xlsx
 
 ## Spark sql
 Spark SQL le permite consultar datos estructurados dentro de los programas Spark, utilizando SQL o una API conocida de DataFrame . Utilizable en Java, Scala, Python y R.
@@ -292,16 +308,22 @@ Primeramente tenemos que crear una tabla o una visualización mas precisamente.
 Una de las maneras para usar sql en spark, es primeramente poner **%sql** y seguidamente abajo de eso ponemos nuestra consulta.
 1. Cantidad de encuestados en las diferentes provincias
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/sql1.PNG)
 
 Lo que estamos obteniedo ahi es la cantidad de encuestados por lsa diferentes provincias del Ecuador.
 2. Cual es la cantidad de mujeres del ecuador perteneciente a las fuerzas armadas
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/sql2.PNG)
 
 Obtenermos la cantidad de mujeres que pertenecen a la fuerza armada
 
 3. Cuantas personas en esta ciudad se dedican a la rama de R. Artes, entretenimiento y recreación
 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/sql3.PNG)
+
 Siendo la ciudad de Loja la cuna de artistas del ecuador, queremos saber cuantas personas en esta ciudad se dedican a la rama de R. Artes, entretenimiento y recreación a lo largo de los años
 4. Cual es la demanda de personas de la provincia de El Oro que se dedican a la rama de B. Explotación de minas y canteras
+
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/sql4.PNG)
 
 Personas que se dedican a Explotación de minas y canteras en la provincia de El Oro
