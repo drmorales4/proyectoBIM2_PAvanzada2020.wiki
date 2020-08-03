@@ -124,7 +124,9 @@ Lo que primero tenemos que hacer es agrupar, en este caso por etnia, luego de ag
 
 
 ## Display
-En el caso de databricks, la forma más fácil de crear una visualización de DataFrame en Databricks es llamar display(<dataframe-name>). Por ejemplo, si tiene un Spark DataFrame diamonds_dfde un conjunto de datos de diamantes agrupados por color de diamante, calcula el precio promedio y llama
+En el caso de databricks para realizar visualizaciones se usa la función display, admite varios tipos de datos y visualizaciones.
+
+Es la forma más fácil de crear una visualización de DataFrame en Databricks es llamar display(<dataframe-name>). Por ejemplo, si tiene un Spark DataFrame diamonds_dfde un conjunto de datos de diamantes agrupados por color de diamante, calcula el precio promedio y llama
 
 Podemos repetir la misma consulta del **pivot**, le quitamos el .show() del final, y lo encerramos usando un display()
 
