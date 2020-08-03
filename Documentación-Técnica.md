@@ -49,23 +49,23 @@ El término mestizo suele utilizarse para nombrar al individuo nacido de un homb
 
 Podemos observar que la etnia Indigena es la que sobresale, la que tiene una mayor poblacion tanto de hombres como de mujeres, esto se debe a que la poblacion indígena son pueblos originarios o nativos, son grupos étnicos que son los habitantes originales de una región determinada, en contraste con los grupos que se han asentado.
 De igual manera se lo puede analizar en la grafica:
-cantGeneroGrafica7
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/cantGeneroGrafica7.jfif)
 
 8. **data.where($"ingreso_laboral".isNull).groupBy("etnia").pivot("genero").count.orderBy("etnia").show**
 En esta consulta se obtuvo la cantidad de nulos expresados en el ingreso laboral, dependiendo del género en las distintas etnias 
 Se realizó un pivot en base al género, se realizó el conteo y ordenamiento de las etnias
-cantNulosIngresos7
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/CantNulosIngresos8.jfif)
 Se puede observar en la imagen que la etnia de mestizos es la que mas datos nulos tiene en cuanto a su ingreso laboral, donde ademas predomina la mujer como la que menos ingresos tiene, puesto que tiene una mayor cantidad de nulos respecto a los hombres.
 
 9. **data.groupBy("etnia").pivot("genero").min("ingreso_laboral").orderBy("etnia").show**
 Mediante un pivot referente al genero, y la funcion min, se obtuvo el valor minimo del ingreso laboral de hombres y mujeres de las distintas etnias, ademas se agruparon y ordenaron los datos en cuanto a la etnia
-minIngreso9
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/minIngreso9.jfif)
 Se puede observar que el minimo es de 0, lo cual indica que hay personas que no tienen un ingreso laboral, por diferentes razones, tanto como no poseer un trabajo o porque son estudiantes.
 
 10. A diferencia de la sentencia anterior, ahora se obtiene el numero maximo de ingreso laboral de hombres y mujeres de las diferentes etnias
 **data.groupBy("etnia").pivot("genero").max("ingreso_laboral").orderBy("etnia").show**
 De la misma manera se utiliza un pivot referente al género, se obtiene el numero máximo y se ordenan y agrupan los datos en cuanto a las etnias.
-maxIngreso10
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/maxIngreso10.jfif)
 Se observa que el ingreso maximo lo tienen los mestizos tanto en hombres y en mujeres, ya que es una de las etnias sociales mas numerosas y presentes en nuestro pais 
 
 
