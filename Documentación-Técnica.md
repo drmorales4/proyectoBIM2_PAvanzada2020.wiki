@@ -1,7 +1,7 @@
  1. **data.groupBy("edad").pivot("nivel_de_instruccion").agg(round(avg("ingreso_laboral")).cast(IntegerType)).orderBy("edad").show**
 Para esta primera consulta lo que se realiza es la obtención de un promedio laboral basado en los diferentes niveles de instrucción y los rangos de edad.
 Como se puede observar en la siguiente imagen:  
-promLaboral1
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/promLaboral1.PNG)
 Se realizó un pivot en cuanto al nivel de instrucción y un promedio del ingreso laboral, ademas se lo ordenó de acuerdo a las edades.
 Se analizó lo siguiente:
 El ingreso laboral en cuanto a los diferentes niveles de instrucción, el ingreso es mayor al nivel de Post grado a partir de los 25 años en adelante, de esta manera se puede concluir que las personas que cruzaron la primaria hasta la universidad y luego realizaron un post grado tienen un mayor sueldo, una mayor entrada económica en el sector laboral.
