@@ -249,3 +249,24 @@ Así mismo para cantones.
 ## Spark sql
 Spark SQL le permite consultar datos estructurados dentro de los programas Spark, utilizando SQL o una API conocida de DataFrame . Utilizable en Java, Scala, Python y R.
 
+## Ejercicios sql
+Primeramente tenemos que crear una tabla o una visualización mas precisamente.
+
+`data3.createOrReplaceTempView("TABLE_DATA")`
+
+Una de las maneras para usar sql en spark, es primeramente poner **%sql** y seguidamente abajo de eso ponemos nuestra consulta.
+1. Cantidad de encuestados en las diferentes provincias
+
+
+Lo que estamos obteniedo ahi es la cantidad de encuestados por lsa diferentes provincias del Ecuador.
+2. Cual es la cantidad de mujeres del ecuador perteneciente a las fuerzas armadas
+
+
+Obtenermos la cantidad de mujeres que pertenecen a la fuerza armada
+
+3. Cuantas personas en esta ciudad se dedican a la rama de R. Artes, entretenimiento y recreación
+
+Siendo la ciudad de Loja la cuna de artistas del ecuador, queremos saber cuantas personas en esta ciudad se dedican a la rama de R. Artes, entretenimiento y recreación a lo largo de los años
+4. Cual es la demanda de personas de la provincia de El Oro que se dedican a la rama de B. Explotación de minas y canteras
+
+Personas que se dedican a Explotación de minas y canteras en la provincia de El Oro
