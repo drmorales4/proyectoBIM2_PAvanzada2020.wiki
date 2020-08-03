@@ -311,7 +311,7 @@ Una de las maneras para usar sql en spark, es primeramente poner **%sql** y segu
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/sql1.PNG)
 
 Lo que estamos obteniedo ahi es la cantidad de encuestados por lsa diferentes provincias del Ecuador.
-2. Cual es la cantidad de mujeres del ecuador perteneciente a las fuerzas armadas
+2. Comparación de mujeres y hombres del ecuador perteneciente a las fuerzas armadas
 
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/documentacionTecnicaparte2/sql2.PNG)
 
