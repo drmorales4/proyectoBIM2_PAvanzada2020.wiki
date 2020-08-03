@@ -45,7 +45,7 @@ El término mestizo suele utilizarse para nombrar al individuo nacido de un homb
 
 7. Para la siguiente consulta se realiza un conteo y una demostracion de la cantidad de hombres y mujeres que existen en las diferentes etnias
 **display(data.groupBy("etnia").pivot("genero").count)**
-cantGeneroT7
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/cantGeneroT7.jfif)
 
 Podemos observar que la etnia Indigena es la que sobresale, la que tiene una mayor poblacion tanto de hombres como de mujeres, esto se debe a que la poblacion indígena son pueblos originarios o nativos, son grupos étnicos que son los habitantes originales de una región determinada, en contraste con los grupos que se han asentado.
 De igual manera se lo puede analizar en la grafica:
