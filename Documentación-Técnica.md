@@ -113,6 +113,29 @@ En este caso creamos 2 nuevos DataFrame con los generos hombre y mujer
 Conocer el salario mínimo y máximo de hombres y mujeres, aquellos que tengan un empleo adecuado
 
 
+
+## Pivot
+Se las conoce como tablas dinámicas. Se usa principalmente como una herramienta para el procesamiento de grandes cantidades de datos. Estas tablas con capaces de clasificar, contar, totalizar, entre otras funciones estadísticas. De forma automática de los DataFrame.
+
+`data.groupBy("etnia").pivot("genero").count.orderBy("etnia").show()`
+
+Lo que primero tenemos que hacer es agrupar, en este caso por etnia, luego de agrupar llamo al método pivot y le digo cuales van a ser las columnas, en este caso genero, luego se pone lo que va a ir en la intersección de estas 2 variables, en este caso le ponemos para conocer la cantidad, por lo tanto ponemos un **count **, lo ordenamos por etnia y lo mostramos.
+
+
+
+## Display
+En el caso de databricks, la forma más fácil de crear una visualización de DataFrame en Databricks es llamar display(<dataframe-name>). Por ejemplo, si tiene un Spark DataFrame diamonds_dfde un conjunto de datos de diamantes agrupados por color de diamante, calcula el precio promedio y llama
+
+Podemos repetir la misma consulta del **pivot**, le quitamos el .show() del final, y lo encerramos usando un display()
+
+
+
+Lo que nos muestra es una tabla ya con formato, tambien podemos crear las visualizaciones.
+
+
+
+## Usos y ejercicios
+
  1. **data.groupBy("edad").pivot("nivel_de_instruccion").agg(round(avg("ingreso_laboral")).cast(IntegerType)).orderBy("edad").show**
 Para esta primera consulta lo que se realiza es la obtención de un promedio laboral basado en los diferentes niveles de instrucción y los rangos de edad.
 Como se puede observar en la siguiente imagen:  
