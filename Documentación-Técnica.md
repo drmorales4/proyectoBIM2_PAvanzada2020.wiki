@@ -6,7 +6,7 @@ Básicamente se esta utilizando el objeto spark para leer información que esta 
 
 ### Crear un Esquema
 
-Si la data es muy grande, el tiempo que le va a tomar a spark inferir el esquema va a ser mucho, por lo tanto podemos crear un esquema y entregarle a spark diciendole ya cual es el esquema de datos con el que se va a trabajar. Lo que tiene un esquema son los nombres de las columnas con los tipos de valores que son cada columna. Esto tiene algunas ventajas como evitar que spark haga la determinacion del esquema que puede llegar a ser muy lento, y tambien permite determinar errores si los datos no coiciden con el esquema.
+Si la data es muy grande, el tiempo que le va a tomar a spark inferir el esquema va a ser mucho, por lo tanto podemos crear un esquema y entregarle a spark diciéndole ya cual es el esquema de datos con el que se va a trabajar. Lo que tiene un esquema son los nombres de las columnas con los tipos de valores que son cada columna. Esto tiene algunas ventajas como evitar que spark haga la determinación del esquema que puede llegar a ser muy lento, y también permite determinar errores si los datos no coinciden con el esquema.
 
 
 
@@ -18,9 +18,42 @@ Enviamos al objeto spark el esquema creado anteriormente, al momento de la lectu
 
 ### Imprimir Esquema
 `data.printSchema`
-Imprime el esquema que tiene el DataFrame
 
-### 
+Imprime el esquema que tiene el DataFrame.
+
+### Contar Numero de elementos
+Usamos `data.count` para contar la cantidad de filas que tiene el DataFrame.
+
+## Descripción de Datos
+### describe
+`data.describe("anio", "mes", "provincia", "canton", "ingreso_laboral").show()`
+
+Imprime una tabla de resumen de cada una de las columnas que se hayan puesto a describir. Cuenta cuantos elementos o filas hay, muestra la media junto a la desviación estándar, también muestra el min y el max. Se puede describir una sola varible o tambien en grupo. El .show se usa para mostrar
+
+
+Cuando se usa el describe a un tipo de datos String o cadena, solo presenta la cantidad total, el valor max y el valor min
+### select 
+Usar select para seleccionar las columnas que solamente queremos mostrar 
+`data.select("area").show()`
+
+Con el distict para que muestre los valores únicos que existen, sin repetirse
+`data.select("area").distinct().show`
+
+Usar el .short("Var") para ordenar los resultados
+`data.select("area").distinct().sort("area").show`
+
+
+### grupoBy
+Hacer que se agrupen por valores de alguna variable que le especifiquemos, por ejemplo, agrupar por la varible de grupo_ocupacion y hacer un conteo y ordenar por grupo_ocupacion mismo
+
+
+Usar en el .show() la palabra **false** para que el resultado salga toda la cadena de texto.
+
+### summary
+Es casi igual al **describe** pero en este caso se puede especificar los resultados que quiero que me muestre.
+`data.select("area", "genero", "estado_civil", "nivel_de_instruccion", "etnia", "condicion_actividad", "sectorizacion", "grupo_ocupacion", "rama_actividad").summary("count", "max", "min").show()`
+
+
 
 
  1. **data.groupBy("edad").pivot("nivel_de_instruccion").agg(round(avg("ingreso_laboral")).cast(IntegerType)).orderBy("edad").show**
