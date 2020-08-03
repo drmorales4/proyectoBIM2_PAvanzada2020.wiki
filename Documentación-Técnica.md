@@ -10,38 +10,38 @@ El ingreso laboral en cuanto a los diferentes niveles de instrucción, el ingres
 2. **mayorEdad.groupBy("edad").pivot("genero").max("ingreso_laboral").orderBy("edad").show**
 Para esta consulta se obtuvo el sueldo maximo de las personas mayores de edad en sus diferentes rango tanto para hombres como para mujeres.
 Se realizó un pivot en cuanto al género, se obtuvo el numero maximo del ingreso laboral y se ordenó los datos en cuanto a la edad.
-sueldoMax2
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/sueldoMax2.PNG)
 Se puede observar que entre hombres y mujeres mayores de edad, los hombres tienen un ingreso mayor comparado al de las mujeres, a diferencia de las mujeres entre los 19 y 20 años que tienen un ingreso mayor al del hombre.
 
 3. **data.groupBy("edad", "etnia").pivot("genero").avg("factor_expansion").orderBy("edad").show**
 En este caso se obtuvo un promedio del factor de expansion de las personas menores de edad en cuanto a las diferentes etnias
 Se realizó un pivot del género (hombre, mujer), promedio del factor de expansion y se ordenaron los datos en cuanto a las edades (menores de edad) y de las etnias.
-promFactExp3
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/promFactExp3.PNG)
 Como se puede observar en la imagen, la etnia que mas resalta en los hombres de 15 años es la de Mulato y en las mujeres de 15 años es la de Montubio; estos datos irán cambiando en las diferentes edades tanto como para hombres como para mujeres.
 
 4. **rangoJoven.groupBy("rama_actividad").pivot("edad").count.show(false)**
 Para esta consulta se obtuvo el número de personas (desde los 23 años hasta los 30 años) que existen en los diferentes niveles de instruccion.
 Se realizó un pivot de la edad, se ordenaron los datos de acuerto a la variable de rama de actividad y se realizó el conteo
-ramaAct4
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/ramaActiv4.PNG)
 Como se puede observar en la imagen, la actividad que mayor demanda tiene es la de: Agricultura, ganadería caza y silvicultura y pesca.
 Esta actividad en estos ultimos años se ha popularizado como una actividad para los jovenes, es por esto que facilmente se puede evidenciar en los resultados obtenidos.
 
 5. Para evidenciar de manera grafica la consulta anterior, se realizó lo siguiente:
 display(data.select("rama_actividad").groupBy("rama_actividad").count)
- ramaActTabla5
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/ramaActTabla5.PNG)
 Podemos observar que de igual forma la actividad que mas demanda tiene es la de Agricultura, ganadería caza y silvicultura y pesca, en comparacion con las actividades financieras y de seguros, la cual genera una demanda mucho más baja.
 
 De igual manera se lo puede observar en la grafica: 
-ramaActGrafica5
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/ramaActGrafica5.PNG)
 
 6. **display(data.select("etnia").groupBy("etnia").count.orderBy("etnia"))**
 Para esta consulta se obtuvo la cantidad de encuestados basados en las etnias.
 Se hizo el conteo y se ordenaron los datos respecto a la etnia
-conteoEtniasTabla6
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/conteoEtniasTabla6.jpg)
 
 Se puede observar que la etnia de Mestizos tuvo el mayor numero de encuestados.
 El término mestizo suele utilizarse para nombrar al individuo nacido de un hombre blanco y una mujer indígena, o de un hombre indígena y una mujer blanca.
-conteoEtniasGrafica6
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/conteoEtniasGrafica6.jfif)
 
 7. Para la siguiente consulta se realiza un conteo y una demostracion de la cantidad de hombres y mujeres que existen en las diferentes etnias
 **display(data.groupBy("etnia").pivot("genero").count)**
