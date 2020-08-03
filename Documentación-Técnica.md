@@ -1,15 +1,27 @@
 # Analisis Exploratorio de datos Usando Spark
 ## Spark
-### Crear un DataFrame
+### Leer datos desde un archivo csv
 
-`val data = spark
-    .read
-    .option("inferSchema", "true")
-    .option("header", "true")
-    .option("delimiter", "\t")
-    .csv("/home/drmorales4/Descargas/datos_proyecto/Datos_ENEMDU_PEA_v2.csv")`
+Básicamente se esta utilizando el objeto spark para leer información que esta en el csv ahí mencionado, haciéndole algunas configuraciones, por ejemplo, estoy infiriendo en el esquema, un esquema sirve para saber los tipos de datos de cada una de las columnas; y también estoy configurando para que reconozca las cabeceras, y al final se lee el csv que se ubica en esa dirección.
 
+### Crear un Esquema
+
+Si la data es muy grande, el tiempo que le va a tomar a spark inferir el esquema va a ser mucho, por lo tanto podemos crear un esquema y entregarle a spark diciendole ya cual es el esquema de datos con el que se va a trabajar. Lo que tiene un esquema son los nombres de las columnas con los tipos de valores que son cada columna. Esto tiene algunas ventajas como evitar que spark haga la determinacion del esquema que puede llegar a ser muy lento, y tambien permite determinar errores si los datos no coiciden con el esquema.
+
+
+
+Primero importar datos necesarios. Luego creamos un objeto StructType y dentro existe un arreglo de StructField, y vamos poniendo como se van a llamar las columnas y también poniendo cual va a ser el tipo de dato. Y ya tenemos el esquema creado
+
+### Leer datos con esquema
+Enviamos al objeto spark el esquema creado anteriormente, al momento de la lectura le enviamos atraves de spark read `.schema(myDataSchema)` le digo cual es el esquema que le estoy enviando y le quitamos la parte de inferir esquema.
+
+
+### Imprimir Esquema
 `data.printSchema`
+Imprime el esquema que tiene el DataFrame
+
+### 
+
 
  1. **data.groupBy("edad").pivot("nivel_de_instruccion").agg(round(avg("ingreso_laboral")).cast(IntegerType)).orderBy("edad").show**
 Para esta primera consulta lo que se realiza es la obtención de un promedio laboral basado en los diferentes niveles de instrucción y los rangos de edad.
