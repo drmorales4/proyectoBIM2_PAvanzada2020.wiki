@@ -51,9 +51,66 @@ Usar en el .show() la palabra **false** para que el resultado salga toda la cade
 
 ### summary
 Es casi igual al **describe** pero en este caso se puede especificar los resultados que quiero que me muestre.
+
 `data.select("area", "genero", "estado_civil", "nivel_de_instruccion", "etnia", "condicion_actividad", "sectorizacion", "grupo_ocupacion", "rama_actividad").summary("count", "max", "min").show()`
 
+## Usos y ejemplos
+### Diferentes condiciones de actividad
+`data.select("condicion_actividad").distinct().show`
 
+
+
+Consulta para seleccionar las distintas condiciones de actividad que hay
+### Diferentes estados civiles
+`data.select("estado_civil").distinct().show`
+
+
+Es una consulta para describir los diferentes estados civiles que existen
+### Describir edades
+`data.describe("edad").show()`
+
+
+En este caso estamos describiendo edades para conocer cual son los valores min y max, para su analisis posterior
+### Dividir la data en menores y mayores de edad
+Saber cual es la cantidad de personas mayores y menores de edad y generar 2 nuevos DataFrame con esta informacion de menores y mayores de edad
+
+
+El **.where** nos sirve para poner condiciones.
+
+### Porcentaje que representan los menores y mayores de edad
+Evidenciar cual es el porcentaje que representan los menores y mayores de edad con respecto a todos la data
+
+
+### Porcentajes de mayores de edad que tienen un empleo adecuado y son casados
+Conocer el porcentaje de mayores de edad que tienen un empleo adecuado y que estan casados, en este caso ya usamos el dataFrame de mayores de edad
+
+
+### Cuantas personas mayores de edad tienen un empleo no remunerado.
+Conocer la cantidad de personas que son menores de edad y que trabajan pero no tienen remuneración.
+
+
+
+### Porcentaje de persona de la tercera edad cuentan con un Subempleo por insuficiencia de ingresos
+Conocer el porcentaje que representan las personas de tercera edad pero que tienen un Subempleo por insuficiencia de ingresos. En este caso creamos un nuevo DataFrame con las edades que sean mayores a 65 años
+
+Y luego sacamos el porcentaje
+
+### Cuantas personas mayores de edad hombres, de tienen un Subempleo por insuficiencia de tiempo de trabajo
+Saber la cantidad de personas mayores de edad hombres, que están en una situación de Subempleo por insuficiencia de tiempo de trabajo
+
+
+En el **where** deben ir 2 condiciones
+
+### Cual es el porcentaje de personas menores de edad que tienen un desempleo abierto y un Desempleo oculto
+Conocer que porcentaje representan los menores de edad que tienen un desempleo abierto, esto quiere decir que están buscando trabajo pero que no han encontrado, y conocer el porcentaje que tienen un desempleo oculto, aquellos que no tienen un empleo y tampoco lo están buscando 
+
+### Cuantos hombres y mujeres mayores de edad cuentan con un empleo adecuado
+Cantidad de hombres y mujeres que son mayores de edad y que tienen un empleo adecuado
+
+
+En este caso creamos 2 nuevos DataFrame con los generos hombre y mujer
+### Salario mínimo y máximo de hombres y mujeres que tienen un empleo adecuado
+Conocer el salario mínimo y máximo de hombres y mujeres, aquellos que tengan un empleo adecuado
 
 
  1. **data.groupBy("edad").pivot("nivel_de_instruccion").agg(round(avg("ingreso_laboral")).cast(IntegerType)).orderBy("edad").show**
