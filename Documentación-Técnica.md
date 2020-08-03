@@ -1,4 +1,7 @@
 # Analisis Exploratorio de datos Usando Spark
+## Spark
+
+`data.printSchema`
 
  1. **data.groupBy("edad").pivot("nivel_de_instruccion").agg(round(avg("ingreso_laboral")).cast(IntegerType)).orderBy("edad").show**
 Para esta primera consulta lo que se realiza es la obtención de un promedio laboral basado en los diferentes niveles de instrucción y los rangos de edad.
