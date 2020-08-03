@@ -8,65 +8,86 @@ El ingreso laboral en cuanto a los diferentes niveles de instrucción, el ingres
 
 
 2. **mayorEdad.groupBy("edad").pivot("genero").max("ingreso_laboral").orderBy("edad").show**
-Para esta consulta se obtuvo el sueldo maximo de las personas mayores de edad en sus diferentes rango tanto para hombres como para mujeres.
-Se realizó un pivot en cuanto al género, se obtuvo el numero maximo del ingreso laboral y se ordenó los datos en cuanto a la edad.
+Para esta consulta se obtuvo el sueldo máximo de las personas mayores de edad en sus diferentes rango tanto para hombres como para mujeres.
+Se realizó un pivot en cuanto al género, se obtuvo el numero máximo del ingreso laboral y se ordenó los datos en cuanto a la edad.
+
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/sueldoMax2.PNG)
+
 Se puede observar que entre hombres y mujeres mayores de edad, los hombres tienen un ingreso mayor comparado al de las mujeres, a diferencia de las mujeres entre los 19 y 20 años que tienen un ingreso mayor al del hombre.
 
 3. **data.groupBy("edad", "etnia").pivot("genero").avg("factor_expansion").orderBy("edad").show**
-En este caso se obtuvo un promedio del factor de expansion de las personas menores de edad en cuanto a las diferentes etnias
-Se realizó un pivot del género (hombre, mujer), promedio del factor de expansion y se ordenaron los datos en cuanto a las edades (menores de edad) y de las etnias.
+En este caso se obtuvo un promedio del factor de expansión de las personas menores de edad en cuanto a las diferentes etnias
+Se realizó un pivot del género (hombre, mujer), promedio del factor de expansión y se ordenaron los datos en cuanto a las edades (menores de edad) y de las etnias.
+
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/promFactExp3.PNG)
+
 Como se puede observar en la imagen, la etnia que mas resalta en los hombres de 15 años es la de Mulato y en las mujeres de 15 años es la de Montubio; estos datos irán cambiando en las diferentes edades tanto como para hombres como para mujeres.
 
 4. **rangoJoven.groupBy("rama_actividad").pivot("edad").count.show(false)**
-Para esta consulta se obtuvo el número de personas (desde los 23 años hasta los 30 años) que existen en los diferentes niveles de instruccion.
-Se realizó un pivot de la edad, se ordenaron los datos de acuerto a la variable de rama de actividad y se realizó el conteo
+Para esta consulta se obtuvo el número de personas (desde los 23 años hasta los 30 años) que existen en los diferentes niveles de instrucción.
+Se realizó un pivot de la edad, se ordenaron los datos de acuerdo a la variable de rama de actividad y se realizó el conteo.
+
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/ramaActiv4.PNG)
+
 Como se puede observar en la imagen, la actividad que mayor demanda tiene es la de: Agricultura, ganadería caza y silvicultura y pesca.
-Esta actividad en estos ultimos años se ha popularizado como una actividad para los jovenes, es por esto que facilmente se puede evidenciar en los resultados obtenidos.
+Esta actividad en estos últimos años se ha popularizado como una actividad para los jóvenes, es por esto que fácilmente se puede evidenciar en los resultados obtenidos.
 
-5. Para evidenciar de manera grafica la consulta anterior, se realizó lo siguiente:
+5. Para evidenciar de manera gráfica la consulta anterior, se realizó lo siguiente:
 display(data.select("rama_actividad").groupBy("rama_actividad").count)
-![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/ramaActTabla5.PNG)
-Podemos observar que de igual forma la actividad que mas demanda tiene es la de Agricultura, ganadería caza y silvicultura y pesca, en comparacion con las actividades financieras y de seguros, la cual genera una demanda mucho más baja.
 
-De igual manera se lo puede observar en la grafica: 
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/ramaActTabla5.PNG)
+
+Podemos observar que de igual forma la actividad que mas demanda tiene es la de Agricultura, ganadería caza y silvicultura y pesca, en comparación con las actividades financieras y de seguros, la cual genera una demanda mucho más baja.
+
+De igual manera se lo puede observar en la gráfica: 
+
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/ramaActGrafica5.PNG)
+
 
 6. **display(data.select("etnia").groupBy("etnia").count.orderBy("etnia"))**
 Para esta consulta se obtuvo la cantidad de encuestados basados en las etnias.
 Se hizo el conteo y se ordenaron los datos respecto a la etnia
+
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/conteoEtniasTabla6.jpg)
 
 Se puede observar que la etnia de Mestizos tuvo el mayor numero de encuestados.
 El término mestizo suele utilizarse para nombrar al individuo nacido de un hombre blanco y una mujer indígena, o de un hombre indígena y una mujer blanca.
+
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/conteoEtniasGrafica6.jfif)
 
-7. Para la siguiente consulta se realiza un conteo y una demostracion de la cantidad de hombres y mujeres que existen en las diferentes etnias
+7. Para la siguiente consulta se realiza un conteo y una demostración de la cantidad de hombres y mujeres que existen en las diferentes etnias
 **display(data.groupBy("etnia").pivot("genero").count)**
+
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/cantGeneroT7.jfif)
 
-Podemos observar que la etnia Indigena es la que sobresale, la que tiene una mayor poblacion tanto de hombres como de mujeres, esto se debe a que la poblacion indígena son pueblos originarios o nativos, son grupos étnicos que son los habitantes originales de una región determinada, en contraste con los grupos que se han asentado.
-De igual manera se lo puede analizar en la grafica:
+Podemos observar que la etnia Indígena es la que sobresale, la que tiene una mayor población tanto de hombres como de mujeres, esto se debe a que la población indígena son pueblos originarios o nativos, son grupos étnicos que son los habitantes originales de una región determinada, en contraste con los grupos que se han asentado.
+De igual manera se lo puede analizar en la gráfica:
+
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/cantGeneroGrafica7.jfif)
 
 8. **data.where($"ingreso_laboral".isNull).groupBy("etnia").pivot("genero").count.orderBy("etnia").show**
 En esta consulta se obtuvo la cantidad de nulos expresados en el ingreso laboral, dependiendo del género en las distintas etnias 
 Se realizó un pivot en base al género, se realizó el conteo y ordenamiento de las etnias
+
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/CantNulosIngresos8.jfif)
+
 Se puede observar en la imagen que la etnia de mestizos es la que mas datos nulos tiene en cuanto a su ingreso laboral, donde ademas predomina la mujer como la que menos ingresos tiene, puesto que tiene una mayor cantidad de nulos respecto a los hombres.
 
 9. **data.groupBy("etnia").pivot("genero").min("ingreso_laboral").orderBy("etnia").show**
-Mediante un pivot referente al genero, y la funcion min, se obtuvo el valor minimo del ingreso laboral de hombres y mujeres de las distintas etnias, ademas se agruparon y ordenaron los datos en cuanto a la etnia
+Mediante un pivot referente al genero, y la función min, se obtuvo el valor mínimo del ingreso laboral de hombres y mujeres de las distintas etnias, ademas se agruparon y ordenaron los datos en cuanto a la etnia.
+
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/minIngreso9.jfif)
-Se puede observar que el minimo es de 0, lo cual indica que hay personas que no tienen un ingreso laboral, por diferentes razones, tanto como no poseer un trabajo o porque son estudiantes.
+
+Se puede observar que el mínimo es de 0, lo cual indica que hay personas que no tienen un ingreso laboral, por diferentes razones, tanto como no poseer un trabajo o porque son estudiantes.
 
 10. A diferencia de la sentencia anterior, ahora se obtiene el numero maximo de ingreso laboral de hombres y mujeres de las diferentes etnias
 **data.groupBy("etnia").pivot("genero").max("ingreso_laboral").orderBy("etnia").show**
+
 De la misma manera se utiliza un pivot referente al género, se obtiene el numero máximo y se ordenan y agrupan los datos en cuanto a las etnias.
+
 ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/maxIngreso10.jfif)
-Se observa que el ingreso maximo lo tienen los mestizos tanto en hombres y en mujeres, ya que es una de las etnias sociales mas numerosas y presentes en nuestro pais 
+
+Se observa que el ingreso máximo lo tienen los mestizos tanto en hombres y en mujeres, ya que es una de las etnias sociales mas numerosas y presentes en nuestro país 
 
 
 
