@@ -1,5 +1,13 @@
 # Analisis Exploratorio de datos Usando Spark
 ## Spark
+### Crear un DataFrame
+
+`val data = spark
+    .read
+    .option("inferSchema", "true")
+    .option("header", "true")
+    .option("delimiter", "\t")
+    .csv("/home/drmorales4/Descargas/datos_proyecto/Datos_ENEMDU_PEA_v2.csv")`
 
 `data.printSchema`
 
